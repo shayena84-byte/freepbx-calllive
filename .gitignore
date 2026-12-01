@@ -1,0 +1,15 @@
+# Local artifacts only (do not ignore checked-in Spec Kit skills)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+!.env.example
+*.log
+*.bak
+*.pem
+*.key
+.agents/**/auth.json
+.agents/**/credentials.json
+.agents/**/secrets/
