@@ -1,0 +1,4 @@
+4053c00acc2f89e378e9bec856e72864479dae55bf0bd424f4ed0e64ef9da0a1  calllive-15.1.0-sign-local.php
+45b9f1f9293a13ef7f0f140b75245805e8ee6d27fcb6c738e60b4e69ef1bc2d7  calllive-15.1.0-sign-root-command.txt
+cf562286e0361a130dc7c97bdf38d1dfcd4b0e9533ee91ec78a7f97c1e41ac40  calllive-15.1.0-update-root-command.txt
+6735f5fb917b034362162147697eb001ddb33ff1d5910601454d6178c8cde383  freepbx15-calllive-15.1.0.tar.gz

@@ -4,7 +4,7 @@ namespace FreePBX\modules;
 
 class Calllive implements \BMO
 {
-    const VERSION = '15.0.9';
+    const VERSION = '15.1.0';
     const COLLECTOR_VERSION = '15.0.8';
     const STORAGE = '/var/lib/freepbx-calllive';
     const SNAPSHOT = '/run/freepbx-calllive/snapshot.json';
