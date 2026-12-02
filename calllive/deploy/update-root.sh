@@ -4,7 +4,7 @@
 set -Eeuo pipefail
 umask 027
 export PYTHONDONTWRITEBYTECODE=1
-cl_version=15.0.9
+cl_version=15.1.0
 cl_collector_version=15.0.8
 cl_source="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd -P)"
 cl_backup_root=/var/backups/freepbx-calllive

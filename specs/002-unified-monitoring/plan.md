@@ -1,5 +1,5 @@
 # План реализации — 002-unified-monitoring
-Дата: 2026-12-02. Статус: готов к review, кодирование не начато.
+Дата: 2026-12-02. Статус проверок реализации ведётся в [validation.md](validation.md).
 Spec: [spec.md](spec.md). Дизайн: [design.md](design.md). Контракт: [contracts/ui.md](contracts/ui.md).
 
 ## Technical context
